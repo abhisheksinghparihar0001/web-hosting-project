@@ -70,3 +70,4 @@ technova-ecommerce/
 ├── nginx/                   # Custom NGINX configuration files for the web server
 └── README.md                # Project documentation (You are here!)
 
+---
