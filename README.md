@@ -71,3 +71,4 @@ technova-ecommerce/
 └── README.md                # Project documentation (You are here!)
 
 ---
+---
