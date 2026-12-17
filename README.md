@@ -60,6 +60,7 @@ Before you begin the installation, ensure that your local machine meets the foll
 ---
 ---
 ---
+---
 
 ## 📂 Project Structure
 Here is an overview of the project's directory structure and the purpose of each component:
